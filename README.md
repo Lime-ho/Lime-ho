@@ -37,11 +37,18 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>🤖 Claude Discord Q&A Bot <sup><img src="https://img.shields.io/badge/WIP-개발_중-f5c542?style=flat-square"></sup></h3>
       <p>Anthropic <b>Claude API</b>를 활용해 Discord에서 질문에 답해주는 Q&A 봇을 개발하고 있습니다.</p>
       <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white">
       <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white">
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧱 Roblox Game <sup><img src="https://img.shields.io/badge/WIP-개발_중-f5c542?style=flat-square"></sup></h3>
+      <p><b>roblox-duo</b> 팀에서 Roblox 게임을 개발하고 있습니다.</p>
+      <img src="https://img.shields.io/badge/Roblox_Studio-00A2FF?style=flat-square&logo=robloxstudio&logoColor=white">
+      <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white">
+      <img src="https://img.shields.io/badge/Private_Repo-555555?style=flat-square&logo=github&logoColor=white">
     </td>
   </tr>
 </table>
